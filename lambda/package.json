@@ -1,0 +1,17 @@
+{
+  "name": "voice-diet-assistant",
+  "version": "1.0.0",
+  "description": "Alexa custom skill: chat with Claude through the Anthropic API and get a daily diet plan with nightly prep reminders",
+  "main": "index.js",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.19.0",
+    "@aws-sdk/client-dynamodb": "^3.700.0",
+    "@aws-sdk/lib-dynamodb": "^3.700.0",
+    "ask-sdk-core": "2.14.0",
+    "ask-sdk-model": "^1.86.0"
+  }
+}

@@ -1,0 +1,27 @@
+// Generated with the interaction model. Maps each intent to the word it starts with.
+module.exports = {
+  "WhatQuestionIntent": "what",
+  "WhoQuestionIntent": "who",
+  "WhyQuestionIntent": "why",
+  "HowQuestionIntent": "how",
+  "WhenQuestionIntent": "when",
+  "WhereQuestionIntent": "where",
+  "WhichQuestionIntent": "which",
+  "IsQuestionIntent": "is",
+  "AreQuestionIntent": "are",
+  "CanQuestionIntent": "can",
+  "ShouldQuestionIntent": "should",
+  "WouldQuestionIntent": "would",
+  "DoQuestionIntent": "do",
+  "DoesQuestionIntent": "does",
+  "DidQuestionIntent": "did",
+  "WillQuestionIntent": "will",
+  "ExplainIntent": "explain",
+  "DescribeIntent": "describe",
+  "DefineIntent": "define",
+  "TellMeIntent": "tell me",
+  "GiveMeIntent": "give me",
+  "WriteIntent": "write",
+  "TranslateIntent": "translate",
+  "SuggestIntent": "suggest"
+};

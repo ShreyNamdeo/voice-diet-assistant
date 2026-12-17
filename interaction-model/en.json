@@ -1,0 +1,599 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "my a. i.",
+      "intents": [
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": [
+            "that is all",
+            "that's all",
+            "nothing",
+            "goodbye",
+            "bye",
+            "i'm done"
+          ]
+        },
+        {
+          "name": "AMAZON.NavigateHomeIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.FallbackIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NoIntent",
+          "samples": []
+        },
+        {
+          "name": "AskAssistantIntent",
+          "slots": [
+            {
+              "name": "query",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "question {query}",
+            "i have a question {query}",
+            "ask {query}",
+            "i want to know {query}",
+            "tell claude {query}",
+            "please {query}",
+            "follow up {query}",
+            "and {query}",
+            "also {query}"
+          ]
+        },
+        {
+          "name": "WhatQuestionIntent",
+          "slots": [
+            {
+              "name": "query",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "what {query}",
+            "what's {query}"
+          ]
+        },
+        {
+          "name": "WhoQuestionIntent",
+          "slots": [
+            {
+              "name": "query",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "who {query}",
+            "who's {query}"
+          ]
+        },
+        {
+          "name": "WhyQuestionIntent",
+          "slots": [
+            {
+              "name": "query",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "why {query}"
+          ]
+        },
+        {
+          "name": "HowQuestionIntent",
+          "slots": [
+            {
+              "name": "query",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "how {query}"
+          ]
+        },
+        {
+          "name": "WhenQuestionIntent",
+          "slots": [
+            {
+              "name": "query",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "when {query}"
+          ]
+        },
+        {
+          "name": "WhereQuestionIntent",
+          "slots": [
+            {
+              "name": "query",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "where {query}",
+            "where's {query}"
+          ]
+        },
+        {
+          "name": "WhichQuestionIntent",
+          "slots": [
+            {
+              "name": "query",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "which {query}"
+          ]
+        },
+        {
+          "name": "IsQuestionIntent",
+          "slots": [
+            {
+              "name": "query",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "is {query}"
+          ]
+        },
+        {
+          "name": "AreQuestionIntent",
+          "slots": [
+            {
+              "name": "query",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "are {query}"
+          ]
+        },
+        {
+          "name": "CanQuestionIntent",
+          "slots": [
+            {
+              "name": "query",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "can {query}",
+            "could {query}"
+          ]
+        },
+        {
+          "name": "ShouldQuestionIntent",
+          "slots": [
+            {
+              "name": "query",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "should {query}"
+          ]
+        },
+        {
+          "name": "WouldQuestionIntent",
+          "slots": [
+            {
+              "name": "query",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "would {query}"
+          ]
+        },
+        {
+          "name": "DoQuestionIntent",
+          "slots": [
+            {
+              "name": "query",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "do {query}"
+          ]
+        },
+        {
+          "name": "DoesQuestionIntent",
+          "slots": [
+            {
+              "name": "query",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "does {query}"
+          ]
+        },
+        {
+          "name": "DidQuestionIntent",
+          "slots": [
+            {
+              "name": "query",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "did {query}"
+          ]
+        },
+        {
+          "name": "WillQuestionIntent",
+          "slots": [
+            {
+              "name": "query",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "will {query}"
+          ]
+        },
+        {
+          "name": "ExplainIntent",
+          "slots": [
+            {
+              "name": "query",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "explain {query}"
+          ]
+        },
+        {
+          "name": "DescribeIntent",
+          "slots": [
+            {
+              "name": "query",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "describe {query}"
+          ]
+        },
+        {
+          "name": "DefineIntent",
+          "slots": [
+            {
+              "name": "query",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "define {query}"
+          ]
+        },
+        {
+          "name": "TellMeIntent",
+          "slots": [
+            {
+              "name": "query",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "tell me {query}"
+          ]
+        },
+        {
+          "name": "GiveMeIntent",
+          "slots": [
+            {
+              "name": "query",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "give me {query}"
+          ]
+        },
+        {
+          "name": "WriteIntent",
+          "slots": [
+            {
+              "name": "query",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "write {query}"
+          ]
+        },
+        {
+          "name": "TranslateIntent",
+          "slots": [
+            {
+              "name": "query",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "translate {query}"
+          ]
+        },
+        {
+          "name": "SuggestIntent",
+          "slots": [
+            {
+              "name": "query",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "suggest {query}",
+            "recommend {query}"
+          ]
+        },
+        {
+          "name": "MealIntent",
+          "slots": [
+            {
+              "name": "meal",
+              "type": "MEAL_TYPE"
+            }
+          ],
+          "samples": [
+            "what should i eat for {meal}",
+            "what should i eat for {meal} today",
+            "what should i have for {meal}",
+            "what should i have for {meal} today",
+            "what do i eat for {meal}",
+            "what do i eat for {meal} today",
+            "what can i eat for {meal}",
+            "what can i eat for {meal} today",
+            "what's for {meal}",
+            "what's for {meal} today",
+            "what is for {meal} today",
+            "what is my {meal}",
+            "what is my {meal} today",
+            "what's my {meal} today",
+            "what is today's {meal}",
+            "what's today's {meal}",
+            "what should i make for {meal}",
+            "what should i cook for {meal}",
+            "what should i cook for {meal} today",
+            "tell me today's {meal}",
+            "tell me my {meal} for today",
+            "suggest {meal} for today",
+            "{meal} plan",
+            "today's {meal}",
+            "my {meal} today",
+            "what should i eat in the {meal}",
+            "what should i eat in {meal}",
+            "what to eat in {meal}",
+            "what to eat for {meal}",
+            "what to eat in {meal} today",
+            "what to eat for {meal} today"
+          ]
+        },
+        {
+          "name": "NextMealIntent",
+          "samples": [
+            "what should i eat now",
+            "what should i eat next",
+            "what do i eat now",
+            "what's my next meal",
+            "what is my next meal",
+            "what should i eat right now",
+            "what to eat now",
+            "i'm hungry",
+            "i am hungry"
+          ]
+        },
+        {
+          "name": "DietPlanIntent",
+          "samples": [
+            "what is my diet plan",
+            "what is my diet plan today",
+            "what's my diet plan today",
+            "what's today's diet plan",
+            "tell me my diet plan",
+            "tell me today's diet plan",
+            "give me my diet plan",
+            "give me today's diet plan",
+            "read my diet plan",
+            "diet plan",
+            "today's diet plan",
+            "what should i eat today",
+            "what do i eat today",
+            "what is my meal plan today",
+            "what's my meal plan",
+            "tell me today's meal plan",
+            "what are my meals today",
+            "what is my diet plan for today",
+            "diet plan for today"
+          ]
+        },
+        {
+          "name": "NewDietPlanIntent",
+          "samples": [
+            "make a new diet plan",
+            "make a new diet plan for today",
+            "change today's diet plan",
+            "change my diet plan",
+            "give me a different diet plan",
+            "new diet plan",
+            "make another diet plan",
+            "i don't like today's plan",
+            "change today's plan"
+          ]
+        },
+        {
+          "name": "TomorrowMealIntent",
+          "slots": [
+            {
+              "name": "meal",
+              "type": "MEAL_TYPE"
+            }
+          ],
+          "samples": [
+            "what should i eat for {meal} tomorrow",
+            "what should i have for {meal} tomorrow",
+            "what's for {meal} tomorrow",
+            "what is for {meal} tomorrow",
+            "what is my {meal} tomorrow",
+            "what's my {meal} tomorrow",
+            "what is tomorrow's {meal}",
+            "what's tomorrow's {meal}",
+            "tomorrow's {meal}",
+            "what to eat for {meal} tomorrow",
+            "what to eat in {meal} tomorrow",
+            "what should i eat in {meal} tomorrow",
+            "what should i cook for {meal} tomorrow",
+            "tell me tomorrow's {meal}"
+          ]
+        },
+        {
+          "name": "TomorrowPlanIntent",
+          "samples": [
+            "what is my diet plan tomorrow",
+            "what is my diet plan for tomorrow",
+            "what's my diet plan for tomorrow",
+            "what's tomorrow's diet plan",
+            "tell me tomorrow's diet plan",
+            "give me tomorrow's diet plan",
+            "tomorrow's diet plan",
+            "diet plan for tomorrow",
+            "what should i eat tomorrow",
+            "what do i eat tomorrow",
+            "what is my meal plan tomorrow",
+            "what are my meals tomorrow"
+          ]
+        },
+        {
+          "name": "PrepIntent",
+          "samples": [
+            "what should i soak tonight",
+            "what should i soak today",
+            "what do i need to soak",
+            "what do i need to soak tonight",
+            "what to soak tonight",
+            "what to soak for tomorrow",
+            "what should i soak for tomorrow",
+            "what should i prepare tonight",
+            "what do i need to prepare tonight",
+            "what do i need to prepare for tomorrow",
+            "what prep do i need tonight",
+            "do i need to soak anything",
+            "do i need to soak anything tonight",
+            "do i need to soak anything for tomorrow",
+            "is there anything to soak tonight",
+            "anything to soak tonight",
+            "what should i prep for tomorrow"
+          ]
+        },
+        {
+          "name": "SetupReminderIntent",
+          "samples": [
+            "set up my diet reminder",
+            "set up diet reminder",
+            "set up my diet reminders",
+            "set my diet reminder",
+            "turn on diet reminders",
+            "turn on my diet reminder",
+            "set a nightly reminder",
+            "set up my nightly reminder",
+            "remind me to soak chana",
+            "remind me what to soak",
+            "remind me what to soak every night",
+            "remind me every night what to soak",
+            "set up the soaking reminder",
+            "set a soaking reminder",
+            "start diet reminders"
+          ]
+        }
+      ],
+      "types": [
+        {
+          "name": "MEAL_TYPE",
+          "values": [
+            {
+              "name": {
+                "value": "breakfast",
+                "synonyms": [
+                  "nashta",
+                  "nasta",
+                  "morning",
+                  "morning meal"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "post workout snack",
+                "synonyms": [
+                  "morning snack",
+                  "mid morning snack",
+                  "mid-morning snack",
+                  "after gym",
+                  "after the gym",
+                  "post workout",
+                  "after workout",
+                  "post gym",
+                  "snack before lunch"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "lunch",
+                "synonyms": [
+                  "afternoon meal",
+                  "lunch time"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "evening snack",
+                "synonyms": [
+                  "snack",
+                  "snacks",
+                  "evening",
+                  "tea time snack",
+                  "evening tea",
+                  "afternoon snack"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "dinner",
+                "synonyms": [
+                  "supper",
+                  "night",
+                  "tonight",
+                  "night meal",
+                  "dinner tonight"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
